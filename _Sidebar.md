@@ -3,3 +3,18 @@
 - [???](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
 - [Step 3](Allright!-Let's-finish-it!)
 - [Profit!](https://www.youtube.com/watch?v=QGJuMBdaqIw)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<details>
+  <summary>Why the Katy Perry song?</summary>
+  Jason13Official listens to this song 24/7. When he's modding, he usually has multiple tabs open and listens to it several times at once. At the same time. Completely crazy, right?
+
+  [Insert Jonathan Frakes meme here]
+
+  Yeah - that's made up. I'm the one who does it. :(
+</details>
