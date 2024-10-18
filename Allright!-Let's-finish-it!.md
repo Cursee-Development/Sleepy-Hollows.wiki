@@ -2,7 +2,7 @@
 
 Disturbing the rest at the small tombstones wasn’t enough, so let's take it a step further and find ourselves a real, huge cemetery.
 
-**Cemetery** is a new structure that can only be found on the surface in Sleepy Hollows. It consists of a large, imposing fence (which pretty much suggests you shouldn't go in there...), small catacombs, many gravestones, small paths, and a large plateau. That’s where you need to go!
+The **Cemetery** is a new structure that can only be found on the surface in Sleepy Hollows. It consists of a large, imposing fence (which pretty much suggests you shouldn't go in there...), small catacombs, many gravestones, small paths, and a large plateau. That’s where you need to go!
 
 In the center of this platform is a **pedestal**. You can place any item on it, and they will be displayed with animations. Sleepy Hollows complete.
 
