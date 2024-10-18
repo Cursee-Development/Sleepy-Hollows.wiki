@@ -10,6 +10,14 @@
 <br>
 <br>
 
+- [Wiki in Hardmode - Halloween Style](Hardmode)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
 <details>
   <summary>Why the Katy Perry song?</summary>
   Jason13Official listens to this song 24/7. When he's modding, he usually has multiple tabs open and listens to it several times at once. At the same time. Completely crazy, right?
