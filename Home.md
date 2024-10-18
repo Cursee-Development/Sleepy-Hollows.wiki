@@ -23,7 +23,7 @@ And with this poem, we, **cph101**, **Jason13Official**, and **Satisfy**, warmly
 
 <br>
 
-This is a simple and plain wiki, consisting only of text, some formatting magic (also known as markdown), and a logo. And that's how it will stay. :)
+This is a simple and plain wiki, consisting only of text, some formatting magic (also known as markdown), and a logo. And that's how it will stay. 
 
 ## Special Thanks
 
