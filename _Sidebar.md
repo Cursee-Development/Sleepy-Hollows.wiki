@@ -25,4 +25,7 @@
   [Insert Jonathan Frakes meme here]
 
   Yeah - that's made up. I'm the one who does it. :(
+
+But you don't even know who wrote this! HA!
+(pls dont check) 
 </details>
