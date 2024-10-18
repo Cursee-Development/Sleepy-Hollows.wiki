@@ -1,13 +1,19 @@
-# LOGO
+<p align="center">
+  <img src="https://github.com/Cursee-Development/Sleepy-Hollows/blob/main/.github/assets/logo/sleepy_hollows.png" alt="Sleepy Hollows Logo" width="700">
+</p>
+
+<div align="center">
 
 ***
 
-> _Need help in the Sleepy Hollows’ land?_  
-> _Struggling with how to best fight the Rider’s hand?_  
-> _Lost and seeking where treasures might hide?_  
-> _Find clues here, but not a full guide._
+ _Need help in the Sleepy Hollows’ land?_  
+ _Struggling with how to best fight the Rider’s hand?_  
+ _Lost and seeking where treasures might hide?_  
+ _Find clues here, but not a full guide._
 
 ***
+
+</div>
 
 And with this poem, we, **cph101**, **Jason13Official**, and **Satisfy**, warmly welcome you to **Sleepy Hollows**!
 
