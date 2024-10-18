@@ -11,7 +11,11 @@
 
 And with this poem, we, **CPH101**, **Jason13Official**, and **Satisfy**, warmly welcome you to **Sleepy Hollows**!
 
+<br>
+
 ❤️ *Thank you so much for downloading Sleepy Hollows!*
+
+<br>
 
 This is a simple and plain wiki, consisting only of text, some formatting magic (also known as markdown), and a logo. And that's how it will stay. :)
 
