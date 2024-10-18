@@ -9,7 +9,7 @@
 
 ***
 
-And with this poem, we, **CPH101**, **Jason13Official**, and **Satisfy**, warmly welcome you to **Sleepy Hollows**!
+And with this poem, we, **cph101**, **Jason13Official**, and **Satisfy**, warmly welcome you to **Sleepy Hollows**!
 
 <br>
 
