@@ -19,7 +19,7 @@ Welcome to the battle against the Horseman!
 ### The battle has two phases:
 
 **Phase I:**  
-100% - 75%, 74% - 50%, 49% - 25%, 24% - 0%
+100% - 0%
 Fight against the Horseman
 
 **Abilities used by the Horseman:**
